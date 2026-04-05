@@ -1,0 +1,1 @@
+A youtube agent based on MCP and local host running ollama LLM (adapted from OpenAI API version by Shaw Taleb )
